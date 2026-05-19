@@ -1,7 +1,7 @@
 // @ts-check
 
 /**
- * @type {import('next-i18next/pages').UserConfig}
+ * @type {import('next-i18next').UserConfig}
  */
 module.exports = {
   // https://www.i18next.com/overview/configuration-options#logging
